@@ -5,21 +5,21 @@
 class Conm < Formula
   desc "Terminal connection manager for databases and SSH hosts"
   homepage "https://github.com/myjupyter/conm"
-  version "0.1.2"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/myjupyter/conm/releases/download/v0.1.2/conm_Darwin_x86_64.tar.gz"
-      sha256 "5da44229c578b5ca93ee90ce2adb53387de898357b1cf23ebc65d38eb16f1ff6"
+      url "https://github.com/myjupyter/conm/releases/download/v0.2.0/conm_Darwin_x86_64.tar.gz"
+      sha256 "40cd5798bf46cb9a9c36a050f917e8a447765f960884289966cf4b4aa203dbc0"
 
       define_method(:install) do
         bin.install "conm"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/myjupyter/conm/releases/download/v0.1.2/conm_Darwin_arm64.tar.gz"
-      sha256 "b665502be0c4f35a2fc6887c8677c2141d78f16d1379f9ccbfc9e3df729ba8b9"
+      url "https://github.com/myjupyter/conm/releases/download/v0.2.0/conm_Darwin_arm64.tar.gz"
+      sha256 "d7a2094c826c0ae908089a06d3e75949efa37bed0512f29750706af9d56e9c80"
 
       define_method(:install) do
         bin.install "conm"
@@ -29,15 +29,15 @@ class Conm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/myjupyter/conm/releases/download/v0.1.2/conm_Linux_x86_64.tar.gz"
-      sha256 "67a3d603ad7387758f6964f6d925e33a16041f163ce512449319786c41da9996"
+      url "https://github.com/myjupyter/conm/releases/download/v0.2.0/conm_Linux_x86_64.tar.gz"
+      sha256 "e023f4f724573fb16e4db18f2d25cb907697a8d70486e019ba49eff260b0fc26"
       define_method(:install) do
         bin.install "conm"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/myjupyter/conm/releases/download/v0.1.2/conm_Linux_arm64.tar.gz"
-      sha256 "4b04d634ed6ee6c7d558f0b528a2251906c764dea3e129a3f7c24567cd776a75"
+      url "https://github.com/myjupyter/conm/releases/download/v0.2.0/conm_Linux_arm64.tar.gz"
+      sha256 "2c0fe2d49a665dfd842b91cf2ac059e94d3f4fd0cef2d05fc547c0be42829872"
       define_method(:install) do
         bin.install "conm"
       end
